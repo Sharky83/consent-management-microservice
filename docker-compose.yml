@@ -1,0 +1,10 @@
+version: '3.8'
+services:
+  consent-api:
+    build: .
+    container_name: consent_api
+    ports:
+      - "8001:8000"
+    environment:
+      - UVICORN_WORKERS=1
+    restart: unless-stopped

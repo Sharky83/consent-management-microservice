@@ -1,0 +1,14 @@
+[project]
+name = "consent-management-microservice"
+version = "1.0.0"
+description = "A FastAPI microservice for user consent management."
+authors = [
+	{ name = "Your Name", email = "your@email.com" }
+]
+dependencies = [
+	"fastapi>=0.110.0",
+	"uvicorn>=0.29.0",
+	"pydantic>=2.7.0",
+	"pytest>=8.2.0"
+]
+[tool.uv]
